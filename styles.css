@@ -1677,19 +1677,22 @@ h1, h2, h3, p {
   display: flex;
   min-height: 66px;
   align-items: center;
-  justify-content: space-between;
-  gap: 18px;
+  justify-content: center;
+  gap: 28px;
   margin-top: -10px;
   padding: 13px 19px;
   border: 1px solid rgba(158,174,202,.13);
   border-radius: 12px;
   background: rgba(9, 13, 20, 0.62);
+  position: relative;
 }
 
 .storyline-label {
   color: #77859c;
   font: 10px var(--font-mono);
   letter-spacing: 0.1em;
+  position: absolute;
+  left: 19px;
 }
 
 .storyline-step {
@@ -2287,8 +2290,9 @@ h1, h2, h3, p {
     flex-wrap: wrap;
     justify-content: flex-start;
     gap: 10px 14px;
+    position: static;
   }
-
+  .storylin { position: static; }
   .storyline-step { white-space: normal; }
 }
 
