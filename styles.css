@@ -1688,7 +1688,7 @@ h1, h2, h3, p {
 
 .storyline-label {
   color: #77859c;
-  font: 8px var(--font-mono);
+  font: 10px var(--font-mono);
   letter-spacing: 0.1em;
 }
 
