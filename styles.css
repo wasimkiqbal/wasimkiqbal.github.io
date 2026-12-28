@@ -2292,7 +2292,7 @@ h1, h2, h3, p {
     gap: 10px 14px;
     position: static;
   }
-  .storyline { position: static; }
+  .storyline-label { position: static; }
   .storyline-step { white-space: normal; }
 }
 
@@ -2306,3 +2306,24 @@ h1, h2, h3, p {
 .contact-form { margin-inline: auto; }
 .contact-form label { text-align: left; }
 .contact-links { justify-content: center; }
+
+/* Direct contact options above the form */
+.contact-direct {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 14px;
+}
+
+.contact-or {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font: 11px var(--font-mono);
+  letter-spacing: 0.06em;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .contact-direct .button { width: 100%; justify-content: center; overflow-wrap: anywhere; }
+}
