@@ -2292,7 +2292,7 @@ h1, h2, h3, p {
     gap: 10px 14px;
     position: static;
   }
-  .storylin { position: static; }
+  .storyline { position: static; }
   .storyline-step { white-space: normal; }
 }
 
